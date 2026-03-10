@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YojanaCheck – Welfare Scheme Eligibility Checker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <!-- ══ HEADER ══════════════════════════════════════════════════ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <div class="brand-emblem">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none">
+            <circle cx="16" cy="16" r="15" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="16" cy="16" r="8" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="16" y1="1" x2="16" y2="31" stroke="currentColor" stroke-width="1.5"/>
+            <line x1="1" y1="16" x2="31" y2="16" stroke="currentColor" stroke-width="1.5"/>
+            <circle cx="16" cy="16" r="2.5" fill="currentColor"/>
+          </svg>
+        </div>
+        <div>
+          <span class="brand-name">YojanaCheck</span>
+          <span class="brand-tagline">Government Scheme Eligibility</span>
+        </div>
+      </div>
+      <nav class="header-nav">
+        <a href="#how-it-works">How It Works</a>
+        <a href="#checker">Check Eligibility</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ══ HERO ════════════════════════════════════════════════════ -->
+  <section class="hero">
+    <div class="hero-bg-pattern"></div>
+    <div class="container hero-content">
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        30+ Central Government Schemes
+      </div>
+      <h1 class="hero-title">
+        Find the welfare<br/>
+        <em>schemes you deserve</em>
+      </h1>
+      <p class="hero-subtitle">
+        Enter your details once. Instantly discover every education, health,<br class="desktop-only"/>
+        agriculture, housing &amp; finance scheme you are eligible for.
+      </p>
+      <a href="#checker" class="btn-primary hero-cta">Check My Eligibility →</a>
+      <div class="hero-categories">
+        <span class="cat-pill edu">Education</span>
+        <span class="cat-pill agri">Agriculture</span>
+        <span class="cat-pill health">Health</span>
+        <span class="cat-pill housing">Housing</span>
+        <span class="cat-pill finance">Finance</span>
+      </div>
+    </div>
+    <div class="hero-stats">
+      <div class="container stats-row">
+        <div class="stat-item">
+          <span class="stat-num">30+</span>
+          <span class="stat-label">Schemes Listed</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">5</span>
+          <span class="stat-label">Categories</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">Free</span>
+          <span class="stat-label">To Use</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <span class="stat-num">100%</span>
+          <span class="stat-label">Official Links</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ HOW IT WORKS ═══════════════════════════════════════════ -->
+  <section class="how-it-works" id="how-it-works">
+    <div class="container">
+      <div class="section-label">Simple Process</div>
+      <h2 class="section-title">How YojanaCheck Works</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">01</div>
+          <h3>Enter Your Details</h3>
+          <p>Fill in basic personal information — age, income, occupation, education and social category.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">02</div>
+          <h3>Instant Matching</h3>
+          <p>Our rule engine checks your profile against official eligibility criteria of all 30+ schemes.</p>
+        </div>
+        <div class="step-arrow">→</div>
+        <div class="step-card">
+          <div class="step-num">03</div>
+          <h3>Apply Directly</h3>
+          <p>See matching schemes grouped by category, with direct links to official government portals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CHECKER FORM ══════════════════════════════════════════════ -->
+  <section class="checker-section" id="checker">
+    <div class="container">
+      <div class="section-label">Eligibility Checker</div>
+      <h2 class="section-title">Enter Your Details</h2>
+      <p class="section-sub">All information is used locally only. We do not store any personal data.</p>
+
+      <div class="form-card" id="formCard">
+        <div class="form-grid">
+
+          <!-- Gender -->
+          <div class="field-group full-width">
+            <label class="field-label">Gender <span class="req">*</span></label>
+            <div class="radio-group">
+              <label class="radio-option">
+                <input type="radio" name="gender" value="male" />
+                <span class="radio-custom"></span>
+                Male
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="gender" value="female" />
+                <span class="radio-custom"></span>
+                Female
+              </label>
+              <label class="radio-option">
+                <input type="radio" name="gender" value="other" />
+                <span class="radio-custom"></span>
+                Other
+              </label>
+            </div>
+          </div>
+
+          <!-- Age -->
+          <div class="field-group">
+            <label class="field-label" for="age">Age <span class="req">*</span></label>
+            <div class="input-wrapper">
+              <input type="number" id="age" name="age" placeholder="e.g. 28" min="0" max="120" class="field-input" />
+              <span class="input-unit">years</span>
+            </div>
+          </div>
+
+          <!-- Annual Income -->
+          <div class="field-group">
+            <label class="field-label" for="income">Annual Family Income <span class="req">*</span></label>
+            <div class="input-wrapper">
+              <span class="input-prefix">₹</span>
+              <input type="number" id="income" name="income" placeholder="e.g. 120000" min="0" class="field-input has-prefix" />
+            </div>
+            <span class="field-hint">Total yearly household income in rupees</span>
+          </div>
+
+          <!-- Occupation -->
+          <div class="field-group">
+            <label class="field-label" for="occupation">Occupation <span class="req">*</span></label>
+            <div class="select-wrapper">
+              <select id="occupation" name="occupation" class="field-select">
+                <option value="">Select occupation…</option>
+                <option value="farmer">Farmer / Agricultural Worker</option>
+                <option value="student">Student</option>
+                <option value="daily_wage">Daily Wage Worker</option>
+                <option value="self_employed">Self-Employed / Small Business</option>
+                <option value="artisan">Artisan / Craftsperson</option>
+                <option value="private_employee">Private Sector Employee</option>
+                <option value="govt_employee">Government Employee</option>
+                <option value="unemployed">Unemployed / Homemaker</option>
+              </select>
+              <span class="select-arrow">↓</span>
+            </div>
+          </div>
+
+          <!-- Social Category -->
+          <div class="field-group">
+            <label class="field-label" for="category">Social Category <span class="req">*</span></label>
+            <div class="select-wrapper">
+              <select id="category" name="category" class="field-select">
+                <option value="">Select category…</option>
+                <option value="general">General</option>
+                <option value="obc">OBC (Other Backward Class)</option>
+                <option value="sc">SC (Scheduled Caste)</option>
+                <option value="st">ST (Scheduled Tribe)</option>
+                <option value="minority">Minority</option>
+              </select>
+              <span class="select-arrow">↓</span>
+            </div>
+          </div>
+
+          <!-- Education Level -->
+          <div class="field-group">
+            <label class="field-label" for="education">Highest Education Level <span class="req">*</span></label>
+            <div class="select-wrapper">
+              <select id="education" name="education" class="field-select">
+                <option value="">Select education…</option>
+                <option value="none">No Formal Education</option>
+                <option value="primary">Primary (Class 1–5)</option>
+                <option value="middle">Middle School (Class 6–8)</option>
+                <option value="secondary">Secondary / Class 10 Pass</option>
+                <option value="higher_secondary">Higher Secondary / Class 12 Pass</option>
+                <option value="graduate">Graduate / Bachelor's Degree</option>
+                <option value="post_graduate">Post Graduate / Master's+</option>
+              </select>
+              <span class="select-arrow">↓</span>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="form-footer">
+          <p id="formError" class="form-error hidden"></p>
+          <button class="btn-submit" id="submitBtn" onclick="checkEligibility()">
+            <span class="btn-text">Check My Eligibility</span>
+            <span class="btn-icon">→</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ RESULTS ══════════════════════════════════════════════════ -->
+  <section class="results-section hidden" id="resultsSection">
+    <div class="container">
+
+      <!-- Summary Banner -->
+      <div class="results-banner" id="resultsBanner">
+        <div class="banner-left">
+          <div class="banner-count" id="bannerCount">0</div>
+          <div class="banner-label">schemes matched for you</div>
+        </div>
+        <button class="btn-reset" onclick="resetForm()">← Check Again</button>
+      </div>
+
+      <!-- Category Filter Tabs -->
+      <div class="category-tabs" id="categoryTabs">
+        <button class="tab-btn active" data-cat="all" onclick="filterCategory('all', this)">All</button>
+      </div>
+
+      <!-- Schemes Grid -->
+      <div class="schemes-grid" id="schemesGrid">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- No Results -->
+      <div class="no-results hidden" id="noResults">
+        <div class="no-results-icon">📋</div>
+        <h3>No schemes found</h3>
+        <p>Based on the details provided, no schemes currently match your profile. Try adjusting your inputs or check back as new schemes are added.</p>
+        <button class="btn-reset" onclick="resetForm()">← Try Again</button>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ════════════════════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-name">YojanaCheck</span>
+        <p>Helping citizens discover government welfare schemes they qualify for. All information is sourced from official government portals.</p>
+      </div>
+      <div class="footer-disclaimer">
+        <strong>Disclaimer:</strong> This platform provides information for awareness purposes only. Eligibility criteria may change. Always verify on official government portals before applying.
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <span>Built for social impact · India</span>
+        <span>Data sourced from official government websites</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
