@@ -4,7 +4,7 @@ A web platform to help Indian citizens discover government welfare schemes they 
 
 ---
 
-## 📸 Features
+##  Features
 
 - **30+ Central Government Schemes** across 5 categories
 - Categories: Education, Agriculture, Health, Housing, Finance
@@ -14,7 +14,7 @@ A web platform to help Indian citizens discover government welfare schemes they 
 
 ---
 
-## 🚀 Run Locally (VS Code)
+##  Run Locally (VS Code)
 
 ### Step 1 — Prerequisites
 
@@ -50,18 +50,18 @@ npm start
 
 You should see:
 ```
-✅  Welfare Checker running at: http://localhost:3000
+ Welfare Checker running at: http://localhost:3000
 ```
 
 ### Step 5 — Open in Browser
 
 Go to: **http://localhost:3000**
 
-The app is now live! 🎉
+The app is now live! 
 
 ---
 
-## 🔧 Development Mode (Auto-Restart)
+##  Development Mode (Auto-Restart)
 
 For development, use `nodemon` which auto-restarts on file changes:
 
@@ -76,7 +76,7 @@ npm run dev
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```
 welfare-checker/
@@ -95,7 +95,7 @@ welfare-checker/
 
 ---
 
-## 🌐 Push to GitHub
+## Push to GitHub
 
 ### Step 1 — Create a GitHub account
 If you don't have one: https://github.com
@@ -171,7 +171,7 @@ Go to `https://github.com/YOUR_USERNAME/welfare-eligibility-checker` — your co
 
 ---
 
-## 🏛️ Schemes Covered
+##  Schemes Covered
 
 | Category | Schemes |
 |----------|---------|
@@ -183,7 +183,7 @@ Go to `https://github.com/YOUR_USERNAME/welfare-eligibility-checker` — your co
 
 ---
 
-## 📌 Notes
+##  Notes
 
 - All eligibility criteria are simplified proxies based on official scheme guidelines
 - Income figures are annual family income in Indian Rupees
